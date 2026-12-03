@@ -1,0 +1,86 @@
+{
+  "name": "SBI Corporate Blue",
+  "dataColors": [
+    "#280071",
+    "#00AEEF",
+    "#4F86C6",
+    "#76C7F2",
+    "#F5B700",
+    "#F28C28",
+    "#2E8B57",
+    "#D64545"
+  ],
+  "background": "#F4F8FC",
+  "foreground": "#172B4D",
+  "tableAccent": "#00AEEF",
+  "good": "#2E8B57",
+  "neutral": "#F5B700",
+  "bad": "#D64545",
+  "maximum": "#280071",
+  "center": "#76C7F2",
+  "minimum": "#EAF2FA",
+  "null": "#B8C4D6",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#172B4D"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#280071"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#172B4D"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#344563"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 13,
+            "color": {
+              "solid": {
+                "color": "#280071"
+              }
+            },
+            "alignment": "left"
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#DCE7F3"
+              }
+            },
+            "radius": 8
+          }
+        ]
+      }
+    }
+  }
+}
